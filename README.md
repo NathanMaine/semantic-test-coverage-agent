@@ -1,6 +1,5 @@
 # Semantic Test Coverage Agent
 
-> 10th Grade Explanation
 This AI looks at the code a programmer wrote and says,
 "You forgot to write a test for this part!"
 Then it automatically writes the test for them to make sure the code will not break later.
