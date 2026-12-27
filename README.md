@@ -4,6 +4,24 @@ This AI looks at the code a programmer wrote and says,
 "You forgot to write a test for this part!"
 Then it automatically writes the test for them to make sure the code will not break later.
 
+<!-- current-status:start -->
+## Current status (2026-12-27)
+
+**Changed in this update**
+
+- The run command in this README now starts the program as a module.
+- Updated `.gitignore`.
+
+**Checked**
+
+- Python 3.12 on macOS: pointed at this repository, it finds 6 functions and writes a report and 6 test skeletons.
+
+**Not checked**
+
+- This repository has no automated tests.
+- `--project-path` must be a folder that contains `src/`.
+<!-- current-status:end -->
+
 ## What This Is
 
 A CLI that:
