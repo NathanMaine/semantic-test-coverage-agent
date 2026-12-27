@@ -33,5 +33,5 @@ python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 
-python src/main.py --project-path sample_project --output-dir out
+python -m src.main --project-path sample_project --output-dir out
 ```
